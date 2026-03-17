@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Globe, Github, Twitter, Linkedin, Facebook, Mail, Phone, MapPin } from "lucide-react";
+import { Globe, Github, Twitter, Linkedin, Facebook, Mail, Phone, MapPin, Instagram } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -15,13 +15,13 @@ export default function Footer() {
             We Bring Business Online. we specialize in creating high-performance digital solutions that drive growth and establishes your brand's authority.
           </p>
           <div className="flex gap-4">
-            <a href="#" className="p-2 bg-slate-800 rounded-full hover:bg-blue-600 hover:text-white transition-all">
-              <Twitter className="w-5 h-5" />
+            <a href="https://www.instagram.com/wbb.online/" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-800 rounded-full hover:bg-blue-600 hover:text-white transition-all">
+              <Instagram className="w-5 h-5" />
             </a>
-            <a href="#" className="p-2 bg-slate-800 rounded-full hover:bg-blue-600 hover:text-white transition-all">
+            <a href="https://www.linkedin.com/company/wbb-online/" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-800 rounded-full hover:bg-blue-600 hover:text-white transition-all">
               <Linkedin className="w-5 h-5" />
             </a>
-            <a href="#" className="p-2 bg-slate-800 rounded-full hover:bg-blue-600 hover:text-white transition-all">
+            <a href="https://www.facebook.com/profile.php?id=61580656718095" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-800 rounded-full hover:bg-blue-600 hover:text-white transition-all">
               <Facebook className="w-5 h-5" />
             </a>
           </div>
@@ -57,15 +57,15 @@ export default function Footer() {
           <ul className="space-y-4">
             <li className="flex items-start gap-3">
               <Mail className="w-5 h-5 text-blue-500 shrink-0" />
-              <span>hello@wbb.online</span>
+              <span>wbbonline07@gmail.com</span>
             </li>
             <li className="flex items-start gap-3">
               <Phone className="w-5 h-5 text-blue-500 shrink-0" />
-              <span>+1 (555) 123-4567</span>
+              <span>+91 89606 96450</span>
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-blue-500 shrink-0" />
-              <span>123 Digital Way, Innovation Hub, Tech City</span>
+              <span>Lucknow, Uttar Pradesh, India</span>
             </li>
           </ul>
         </div>
